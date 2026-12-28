@@ -17,7 +17,7 @@ triggers:
 
 > Selector scheduler helpers are implementation details. Do not import them from package subpaths or teach consumers to wrap selector readables manually.
 
-Public facade: `@themislib/themis/svelte-store` (`store.createSelector` and `Store` selector options). Selector implementation and scheduler internals are package-private; see `@themislib/themis/docs/SELECTORS.md` for behavior.
+Public facade: `@themislib/svelte` (`store.createSelector` and `Store` selector options). Selector implementation and scheduler internals are package-private; see `@themislib/core/docs/SELECTORS.md` for behavior.
 
 ## Scheduling options
 
@@ -45,7 +45,7 @@ live in `../selectors/SKILL.md` → **Choose the factory** and **Selector cachin
 ### Configure coalescing on the Store
 
 ```ts
-import { Store } from "@themislib/themis/svelte-store";
+import { Store } from "@themislib/svelte";
 import { pointerReducer } from "./pointer-slice";
 
 export const store = new Store({ pointer: pointerReducer }, [], {
@@ -112,4 +112,4 @@ export function* pointerAuditSaga() {
 
 - `../selectors/SKILL.md` — building Store-bound selectors and cache contracts.
 - `../selector-lifecycle/SKILL.md` — selector call-site modes and cleanup.
-- `@themislib/themis/docs/SELECTORS.md` — selector memoization and lifecycle rules.
+- `@themislib/core/docs/SELECTORS.md` — selector memoization and lifecycle rules.
