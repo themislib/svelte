@@ -11,7 +11,7 @@ requires:
   - svelte/store
   - svelte/selector-lifecycle
 sources:
-  - "@themislib/themis/svelte-store"
+  - "@themislib/svelte"
   - ../store/SKILL.md
   - ../selector-lifecycle/SKILL.md
 triggers:
@@ -40,8 +40,8 @@ Create a single `Store` instance with app-owned reducers at module scope:
 
 ```typescript
 // src/lib/store/store.ts
-import { Store } from "@themislib/themis/svelte-store";
-import type { StoreState } from "@themislib/themis/types";
+import { Store } from "@themislib/svelte";
+import type { StoreState } from "@themislib/core/types";
 import { counterReducer } from "./slices/counter/counter-slice";
 
 export const store = new Store({ counter: counterReducer });
