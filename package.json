@@ -1,6 +1,6 @@
 {
   "name": "@themislib/svelte",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "publishConfig": { "access": "public" },
   "description": "Svelte 5 store adapter and components for @themislib/core.",
   "keywords": ["svelte", "redux", "saga", "state-management"],
